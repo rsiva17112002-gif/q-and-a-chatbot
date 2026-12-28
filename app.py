@@ -13,7 +13,7 @@ load_dotenv()
 # LangSmith tracking
 os.environ["LANGSMITH_API_KEY"] = os.getenv("LANGSMITH_API_KEY", "")
 os.environ["LANGSMITH_TRACING"] = "true"
-os.environ["LANGCHAIN_PROJECT"] = "Chatbot"
+os.environ["LANGCHAIN_PROJECT"] = "chatbot"
 
 
 # Prompt template
