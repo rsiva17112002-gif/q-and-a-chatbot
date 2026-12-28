@@ -45,7 +45,7 @@ def generate_response(question, api_key, model, temperature, max_tokens):
 
 
 # Streamlit UI
-st.title("CHAT BOT")
+st.title("SIVA CHAT BOT")
 
 st.sidebar.title("Settings")
 
@@ -76,7 +76,7 @@ max_tokens = st.sidebar.slider(
     value=150
 )
 
-st.write("Go ahead and ask some questions!")
+st.write("Come on buddy ask me something...")
 
 user_input = st.text_input("You:")
 
